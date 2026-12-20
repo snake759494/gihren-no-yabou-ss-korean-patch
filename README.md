@@ -6,7 +6,7 @@
 > **게임 데이터는 이 저장소에 없습니다.** 배포물은 원본 디스크에 적용하는 xdelta 바이너리 패치뿐입니다.
 > 본인이 소유한 디스크에서 직접 추출한 이미지가 필요합니다.
 
-현재 최신 릴리스는 **v1.0.4** 입니다. 자세한 내용은 [docs/RELEASE_NOTES_v1.0.4.md](docs/RELEASE_NOTES_v1.0.4.md)에 있습니다.
+현재 최신 릴리스는 **v1.0.5** 입니다. 자세한 내용은 [docs/RELEASE_NOTES_v1.0.5.md](docs/RELEASE_NOTES_v1.0.5.md)에 있습니다.
 
 ---
 
@@ -63,7 +63,7 @@
 
 ### 방법 1 — 간편 적용 (Windows, 권장)
 
-1. 릴리스에서 `gihren-no-yabou-ss-korean-v1.0.4-easy-apply.zip` 을 받아 압축을 풉니다.
+1. 릴리스에서 `gihren-no-yabou-ss-korean-v1.0.5-easy-apply.zip` 을 받아 압축을 풉니다.
 2. 원본 `.bin` 2개를 압축 푼 폴더에 복사합니다.
 3. **`한글패치 적용하기.bat`** 을 더블클릭합니다.
 4. 원본 검증 → 패치 → 결과 검증이 자동으로 진행됩니다(1~2분).
@@ -75,14 +75,14 @@
 
 ```bash
 xdelta3 -d -s "Kidou Senshi Gundam - Gihren no Yabou (Japan) (Track 1).bin" \
-        gihren-no-yabou-ss-korean-v1.0.4.xdelta \
-        "Kidou Senshi Gundam - Gihren no Yabou Korean v1.0.4 (Track 1).bin"
+        gihren-no-yabou-ss-korean-v1.0.5.xdelta \
+        "Kidou Senshi Gundam - Gihren no Yabou Korean v1.0.5 (Track 1).bin"
 ```
 
 그 다음 아래 내용으로 `.cue` 파일을 만듭니다. Track 2 파일명은 실제 파일명과 같아야 합니다.
 
 ```
-FILE "Kidou Senshi Gundam - Gihren no Yabou Korean v1.0.4 (Track 1).bin" BINARY
+FILE "Kidou Senshi Gundam - Gihren no Yabou Korean v1.0.5 (Track 1).bin" BINARY
   TRACK 01 MODE1/2352
     INDEX 01 00:00:00
 FILE "Kidou Senshi Gundam - Gihren no Yabou (Japan) (Track 2).bin" BINARY
@@ -104,7 +104,7 @@ FILE "Kidou Senshi Gundam - Gihren no Yabou (Japan) (Track 2).bin" BINARY
 | SHA-256 | `b7ec40d877056476ce176ba53ee8d88e7718b162fb9e60c99133f48517d55a48` |
 | CRC32 | `7F1F69DC` |
 
-**패치 파일 `gihren-no-yabou-ss-korean-v1.0.4.xdelta` — 11,028,352 바이트 (무압축)**
+**패치 파일 `gihren-no-yabou-ss-korean-v1.0.5.xdelta` — 11,028,352 바이트 (무압축)**
 
 | 알고리즘 | 값 |
 |---|---|
